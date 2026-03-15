@@ -12,9 +12,9 @@ InsightStack provides practical tools for monitoring, evaluation, and learning (
 
 ## Pages
 
+- **[Econometrics Module](Econometrics-Module)** -- DiD, PSM, IV, RDD, sensitivity analysis in Python and R
 - **[Tool Guide](Tool-Guide)** -- Which tool to use for what
 - **[MEL Frameworks](MEL-Frameworks)** -- Common evaluation frameworks explained
-- **[Contributing](Contributing)** -- How to add tools and resources
 
 ## Quick Links
 
